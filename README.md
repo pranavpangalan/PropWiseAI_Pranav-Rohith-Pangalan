@@ -2,7 +2,7 @@
 
 ### AI-Powered Residential Property Valuation Platform
 
-PropWise AI is a machine learning-based property valuation platform designed for the Chennai residential real estate market. It combines predictive analytics, explainable AI, geospatial intelligence and financial assessment to provide transparent property price estimates.
+PropWise AI is a machine learning-based property valuation platform designed for the real estate market. It combines predictive analytics, explainable AI, geospatial intelligence and financial assessment to provide transparent property price estimates.
 
 ## Overview
 
@@ -120,4 +120,4 @@ Functional Prototype
 
 ## Project Name
 
-PropWise AI
+PropWiseAI
