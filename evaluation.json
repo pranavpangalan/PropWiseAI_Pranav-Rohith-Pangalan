@@ -1,0 +1,97 @@
+{
+  "features": [
+    "locality",
+    "property_type",
+    "land_area_sqft",
+    "building_area_sqft",
+    "bedrooms",
+    "age_years",
+    "road_width_ft",
+    "distance_station_km",
+    "distance_hospital_km",
+    "distance_school_km",
+    "demand_index"
+  ],
+  "generated": true,
+  "metrics": {
+    "Extra Trees": {
+      "mae": 1155309.6472998844,
+      "r2": 0.9020207317586578,
+      "rmse": 1551833.2175041721,
+      "selected": false,
+      "selection_mae": 1058262.170651852
+    },
+    "Gradient Boosting": {
+      "mae": 964147.1032360536,
+      "r2": 0.929812819795159,
+      "rmse": 1313429.7389855946,
+      "selected": true,
+      "selection_mae": 885478.7910560569
+    },
+    "Random Forest": {
+      "mae": 1226129.7649199762,
+      "r2": 0.8874069997099217,
+      "rmse": 1663541.5171338222,
+      "selected": false,
+      "selection_mae": 1080312.5319813956
+    },
+    "Ridge Regression": {
+      "mae": 1142234.7911650806,
+      "r2": 0.9075563175024491,
+      "rmse": 1507358.5430947244,
+      "selected": false,
+      "selection_mae": 1088026.348117117
+    }
+  },
+  "model": "Gradient Boosting",
+  "split": [
+    1440,
+    240,
+    240,
+    480
+  ],
+  "test": {
+    "baseline_mae": 1722262.854072325,
+    "coverage": 91.04166666666667,
+    "mae": 964147.1032360536,
+    "pe10": 66.04166666666667,
+    "r2": 0.929812819795159,
+    "rmse": 1313429.7389855946,
+    "test_records": 480
+  },
+  "scope": "Generated records only",
+  "split_method": "Fixed random split",
+  "geographic_stress_test": {
+    "Guduvanchery": {
+      "n": 395,
+      "mae": 5041327.855761165,
+      "mape_pct": 72.84085538439165
+    },
+    "Tambaram": {
+      "n": 415,
+      "mae": 1856526.6906685082,
+      "mape_pct": 19.499020403532167
+    },
+    "Medavakkam": {
+      "n": 411,
+      "mae": 1043864.1345765941,
+      "mape_pct": 8.402530074690823
+    },
+    "Pallavaram": {
+      "n": 364,
+      "mae": 1099753.6776647875,
+      "mape_pct": 9.720135936139556
+    },
+    "Porur": {
+      "n": 410,
+      "mae": 1432144.619658184,
+      "mape_pct": 10.536722378937299
+    },
+    "OMR": {
+      "n": 405,
+      "mae": 2563530.1160450345,
+      "mape_pct": 18.000382666459046
+    }
+  },
+  "geographic_note": "Exploratory leave-one-locality-out stress test. Model family was selected globally. Not independent market validation."
+}
